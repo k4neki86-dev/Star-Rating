@@ -20,6 +20,16 @@ div#root {
   align-items: center;
 }
 
+.rating-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.rating-container > h1, h3 {
+  color: #fff;
+}
+
 .flex-container {
   height: 100px;
   width: 450px;
@@ -27,11 +37,20 @@ div#root {
   display: flex;
   justify-content: center;
   align-items: center;
+  margin: 20px 0;
 }
 
 .star {
   height: 40px;
   width: 40px;
   color: #fff;
+  cursor: pointer;
+}
+
+.rating {
+  height: 40px;
+  width: 40px;
+  color: yellow;
+  transition: color 0.2s ease-in-out;
   cursor: pointer;
 }
